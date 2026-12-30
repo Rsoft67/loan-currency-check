@@ -1,0 +1,226 @@
+{
+ "first": "1999-01-04",
+ "last": "2026-12-30",
+ "ten_days": [
+  {
+   "assets": "CHF",
+   "loan": "EUR",
+   "margin_2": 3.46,
+   "margin_5": 0.22,
+   "margin_10": 0.0,
+   "worst_fall": 8.7,
+   "after": "2011-09-05",
+   "days": 7158
+  },
+  {
+   "assets": "CHF",
+   "loan": "USD",
+   "margin_2": 17.42,
+   "margin_5": 0.56,
+   "margin_10": 0.03,
+   "worst_fall": 11.5,
+   "after": "2011-09-02",
+   "days": 7158
+  },
+  {
+   "assets": "CHF",
+   "loan": "GBP",
+   "margin_2": 11.99,
+   "margin_5": 0.57,
+   "margin_10": 0.0,
+   "worst_fall": 9.8,
+   "after": "2011-09-02",
+   "days": 7158
+  },
+  {
+   "assets": "CHF",
+   "loan": "JPY",
+   "margin_2": 19.04,
+   "margin_5": 2.15,
+   "margin_10": 0.08,
+   "worst_fall": 11.9,
+   "after": "2008-10-14",
+   "days": 7158
+  },
+  {
+   "assets": "EUR",
+   "loan": "CHF",
+   "margin_2": 5.0,
+   "margin_5": 0.6,
+   "margin_10": 0.14,
+   "worst_fall": 18.3,
+   "after": "2015-01-09",
+   "days": 7158
+  },
+  {
+   "assets": "EUR",
+   "loan": "USD",
+   "margin_2": 17.48,
+   "margin_5": 0.95,
+   "margin_10": 0.0,
+   "worst_fall": 9.4,
+   "after": "2008-10-14",
+   "days": 7158
+  },
+  {
+   "assets": "EUR",
+   "loan": "GBP",
+   "margin_2": 9.25,
+   "margin_5": 0.28,
+   "margin_10": 0.0,
+   "worst_fall": 8.7,
+   "after": "2008-12-29",
+   "days": 7158
+  },
+  {
+   "assets": "EUR",
+   "loan": "JPY",
+   "margin_2": 22.32,
+   "margin_5": 2.56,
+   "margin_10": 0.2,
+   "worst_fall": 18.1,
+   "after": "2008-10-14",
+   "days": 7158
+  },
+  {
+   "assets": "USD",
+   "loan": "CHF",
+   "margin_2": 19.78,
+   "margin_5": 1.38,
+   "margin_10": 0.25,
+   "worst_fall": 16.1,
+   "after": "2015-01-08",
+   "days": 7158
+  },
+  {
+   "assets": "USD",
+   "loan": "EUR",
+   "margin_2": 17.27,
+   "margin_5": 0.77,
+   "margin_10": 0.08,
+   "worst_fall": 13.7,
+   "after": "2008-12-04",
+   "days": 7158
+  },
+  {
+   "assets": "USD",
+   "loan": "GBP",
+   "margin_2": 15.83,
+   "margin_5": 0.56,
+   "margin_10": 0.0,
+   "worst_fall": 7.4,
+   "after": "2009-01-26",
+   "days": 7158
+  },
+  {
+   "assets": "USD",
+   "loan": "JPY",
+   "margin_2": 19.38,
+   "margin_5": 1.27,
+   "margin_10": 0.0,
+   "worst_fall": 9.6,
+   "after": "2008-10-14",
+   "days": 7158
+  },
+  {
+   "assets": "GBP",
+   "loan": "CHF",
+   "margin_2": 16.43,
+   "margin_5": 1.66,
+   "margin_10": 0.28,
+   "worst_fall": 16.0,
+   "after": "2015-01-14",
+   "days": 7158
+  },
+  {
+   "assets": "GBP",
+   "loan": "EUR",
+   "margin_2": 10.8,
+   "margin_5": 0.67,
+   "margin_10": 0.01,
+   "worst_fall": 10.2,
+   "after": "2016-06-23",
+   "days": 7158
+  },
+  {
+   "assets": "GBP",
+   "loan": "USD",
+   "margin_2": 15.86,
+   "margin_5": 1.22,
+   "margin_10": 0.22,
+   "worst_fall": 12.7,
+   "after": "2016-06-23",
+   "days": 7158
+  },
+  {
+   "assets": "GBP",
+   "loan": "JPY",
+   "margin_2": 24.76,
+   "margin_5": 3.62,
+   "margin_10": 0.45,
+   "worst_fall": 20.6,
+   "after": "2008-10-14",
+   "days": 7158
+  },
+  {
+   "assets": "JPY",
+   "loan": "CHF",
+   "margin_2": 19.94,
+   "margin_5": 1.73,
+   "margin_10": 0.15,
+   "worst_fall": 16.7,
+   "after": "2015-01-14",
+   "days": 7158
+  },
+  {
+   "assets": "JPY",
+   "loan": "EUR",
+   "margin_2": 20.76,
+   "margin_5": 1.75,
+   "margin_10": 0.03,
+   "worst_fall": 10.1,
+   "after": "2000-12-19",
+   "days": 7158
+  },
+  {
+   "assets": "JPY",
+   "loan": "USD",
+   "margin_2": 18.45,
+   "margin_5": 0.94,
+   "margin_10": 0.0,
+   "worst_fall": 8.2,
+   "after": "2009-02-12",
+   "days": 7158
+  },
+  {
+   "assets": "JPY",
+   "loan": "GBP",
+   "margin_2": 24.17,
+   "margin_5": 2.12,
+   "margin_10": 0.03,
+   "worst_fall": 11.8,
+   "after": "2008-10-27",
+   "days": 7158
+  }
+ ],
+ "checks": {
+  "1": [
+   25779,
+   0.0,
+   0.52,
+   0
+  ],
+  "5": [
+   25779,
+   3.5,
+   0.99,
+   3454
+  ],
+  "20": [
+   25779,
+   11.15,
+   1.71,
+   7799
+  ]
+ }
+}
